@@ -1,0 +1,13 @@
+income,salary,55000.0,Monthly salary
+income,freelance,8000.0,Website project
+expense,rent,15000.0,Room rent December
+expense,food,6500.0,Groceries and mess
+expense,travel,2500.0,Metro and auto
+expense,bills,3200.0,Electricity phone internet
+expense,shopping,4500.0,Clothes and shoes
+expense,entertainment,2200.0,Movies and outing
+expense,health,1200.0,Medicines
+expense,education,2500.0,Online course
+expense,emi,5000.0,Bike loan EMI
+expense,food,1800.0,Swiggy orders
+income,rent,10000.0,Oo
