@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/finplan-banner.png" alt="FinPlan — AI-Based Personal Financial Planner" width="100%" />
+  <img src="assets/finplan-screenshot.png" alt="FinPlan Control Panel — AI-Based Personal Financial Planner" width="850" />
 </p>
 
 # FinPlan — AI-Based Personal Financial Planner
@@ -38,7 +38,7 @@
 ```text
 .
 ├── assets/
-│   └── finplan-banner.png        # Project banner image
+│   └── finplan-screenshot.png    # Application GUI screenshot
 ├── FinPlan/
 │   ├── data/
 │   │   └── transactions.txt      # Sample monthly transaction data
